@@ -2,130 +2,147 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>강릉 1박 2일 가이드북</title>
 <meta name="description" content="자동차로 가는 강릉 1박 2일. 시간표 코스 세 가지, 인원별 예산, 숙소 요금 비교를 A4 30쪽에 담은 PDF 가이드북이에요.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="강릉 1박 2일 가이드북">
 <meta property="og:description" content="시간표 코스 세 가지, 인원별 예산, 숙소 요금 비교를 A4 30쪽에 담았어요.">
-<meta name="theme-color" content="#0b5d8c">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@700;800&family=Noto+Sans+KR:wght@400;500;700&display=swap">
+<meta name="theme-color" content="#ffffff">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap">
 <style>
-:root{color-scheme:light;--ink:#11202b;--mute:#4b5c68;--blue:#1769e0;--sea:#0b5d8c;--sky:#edf6ff;--sand:#dceafa;--line:#cfdae3}
+:root{color-scheme:light;--ink:#212124;--mute:#5c6068;--or:#f26000;--or2:#d95200;--peach:#fff1e6;--gray:#f2f3f6;--line:#e6e8ec}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{margin:0;background:#fff;color:var(--ink);font:17px/1.7 'Noto Sans KR','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
-h1,h2,h3{font-family:'Gothic A1','Noto Sans KR','Malgun Gothic',sans-serif;line-height:1.2;margin:0;letter-spacing:-.02em}
-h2{font-size:clamp(28px,3.6vw,42px);font-weight:800}
-h3{font-size:21px;font-weight:700}
-p{margin:0}img{display:block;max-width:100%;height:auto}a{color:inherit}
-.wrap{max-width:1160px;margin:0 auto;padding-inline:max(20px,4vw)}
-.sec{padding-block:clamp(56px,8vw,104px)}
-.sub{color:var(--mute);margin-top:14px;max-width:34em}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.65 'Noto Sans KR','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{line-height:1.3;letter-spacing:-.02em}
+h2{font-size:clamp(26px,3.4vw,36px);font-weight:800}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1080px;margin:0 auto;padding-inline:20px}
+.sec{padding-block:clamp(52px,7vw,88px)}
+.sub{color:var(--mute);margin-top:10px;font-size:17px}
 .nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
-.nav .wrap{display:flex;align-items:center;gap:26px;height:62px}
-.nav b{font-family:'Gothic A1','Malgun Gothic',sans-serif;margin-right:auto;white-space:nowrap}
-.nav a:not(.buy){text-decoration:none;font-size:15px;padding:10px 0}
-.buy{display:inline-flex;align-items:center;justify-content:center;min-height:56px;padding:0 34px;border-radius:12px;background:var(--blue);color:#fff;font-weight:700;font-size:18px;text-decoration:none;white-space:nowrap}
-.buy:hover{background:#0f56bd}
-.nav .buy{min-height:44px;padding:0 20px;font-size:15px;border-radius:10px}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #f2a33a;outline-offset:3px}
-.hero{position:relative;background:linear-gradient(#edf6ff,#b5d8fa 62%);overflow:hidden}
-.hero svg.sc{position:absolute;left:0;bottom:0;width:100%;height:44%}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,5vw,72px);align-items:center;padding-block:clamp(44px,6vw,80px)}
-.hero .t{padding-bottom:clamp(120px,17vw,220px)}
-h1{font-size:clamp(38px,5.6vw,66px);font-weight:800;line-height:1.1}
-.hero .t p{font-size:clamp(17px,1.6vw,20px);margin:22px 0 28px;max-width:26em}
-.act{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px}
-.act small{font-size:15px}
-.price{font:800 28px 'Gothic A1','Malgun Gothic',sans-serif}
-.book{width:min(100%,380px);justify-self:end;border-radius:3px 8px 8px 3px;box-shadow:-10px 14px 0 #0b3f60,0 34px 50px #0b2f4a55}
-.pages{display:grid;grid-template-columns:repeat(4,1fr);gap:26px;margin-top:44px}
-figure{margin:0}figure img{border:1px solid var(--line);border-radius:4px;box-shadow:0 10px 26px #0b2f4a1f}
-figcaption{margin-top:16px;font-size:16px;color:var(--mute);line-height:1.6}figcaption b{display:block;color:var(--ink);font-size:18px}
-.sea{background:var(--sea);color:#fff}.sea .sub{color:#dcebf6}
-.seg{display:inline-flex;gap:4px;margin-top:28px;background:#084a70;border-radius:12px;padding:5px}
-.seg button{font:700 16px 'Noto Sans KR','Malgun Gothic',sans-serif;min-height:44px;padding:0 20px;border:0;border-radius:9px;background:none;color:#fff;cursor:pointer}
-.seg button[aria-pressed=true]{background:#fff;color:var(--sea)}
-.crs{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-top:36px}
-.crs>div{border-top:2px solid #7fb9da;padding-top:20px}
-.crs .won{font:800 clamp(30px,3.4vw,40px)/1.2 'Gothic A1','Malgun Gothic',sans-serif;margin:14px 0 2px;font-variant-numeric:tabular-nums}
-.crs small{font-size:14px;color:#dcebf6}.crs p{margin-top:14px}
-.fine{font-size:14px;color:#dcebf6;margin-top:32px;max-width:52em}
-.toc{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(28px,6vw,90px);align-items:start}
-.toc ol{list-style:none;margin:0;padding:0;border-top:2px solid var(--ink)}
-.toc li{display:grid;grid-template-columns:7.2em 1fr auto;gap:18px;padding:17px 0;border-bottom:1px solid var(--line)}
-.toc li span{color:var(--mute)}.toc li em{font-style:normal;color:var(--mute);font-variant-numeric:tabular-nums;white-space:nowrap}
-.know{background:var(--sky)}
-details{border-bottom:1px solid #b9cfe2}details:first-of-type{border-top:2px solid var(--ink);margin-top:34px}
-summary{cursor:pointer;font-weight:700;font-size:18px;padding:20px 34px 20px 0;list-style:none;position:relative}
+.nav .wrap{display:flex;align-items:center;gap:26px;height:64px}
+.nav b{margin-right:auto;font-size:18px;font-weight:800;color:var(--or);white-space:nowrap}
+.nav a:not(.buy){color:var(--ink);text-decoration:none;font-weight:500;padding:10px 0}
+.nav a:not(.buy):hover{color:var(--or)}
+.buy{display:flex;align-items:center;justify-content:center;min-height:56px;padding:0 28px;border-radius:10px;background:var(--or);color:#fff;font-weight:700;font-size:19px;text-decoration:none;white-space:nowrap}
+.buy:hover{background:var(--or2)}
+.nav .buy{min-height:44px;padding:0 18px;border-radius:8px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1769e0;outline-offset:2px}
+.item{display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(28px,5vw,64px);padding-block:36px clamp(52px,7vw,88px);align-items:start}
+.big{background:var(--peach);border-radius:20px;padding:30px;display:flex;justify-content:center}
+.big img{height:min(600px,68vh);width:auto;object-fit:contain;border-radius:6px;box-shadow:0 12px 30px #7a34001f}
+.thumbs{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:12px}
+.thumbs button{padding:0;border:2px solid var(--line);border-radius:12px;background:#fff;overflow:hidden;cursor:pointer;aspect-ratio:1}
+.thumbs button[aria-pressed=true]{border-color:var(--or)}
+.thumbs img{width:100%;height:100%;object-fit:cover;object-position:top}
+#cap{margin-top:12px;color:var(--mute);min-height:1.65em}
+.who{display:flex;align-items:center;gap:12px;padding-bottom:20px;border-bottom:1px solid var(--line);line-height:1.45}
+.who svg{flex:none;width:48px;height:48px}.who span{display:block;font-size:14px;color:var(--mute)}
+h1{font-size:clamp(27px,3.2vw,36px);font-weight:800;margin-top:24px}
+.cat{color:var(--mute);font-size:15px;margin-top:6px}
+.price{display:block;font-size:30px;font-weight:800;line-height:1.3;white-space:nowrap}
+.info .price{margin-top:14px}
+.info>p.d{margin-top:20px;font-size:17px}
+.info ul{list-style:none;margin:22px 0 26px;padding:0}
+.info li{position:relative;padding:7px 0 7px 32px}
+.info li::before{content:"";position:absolute;left:2px;top:12px;width:18px;height:18px;border-radius:50%;background:var(--peach)}
+.info li::after{content:"";position:absolute;left:8px;top:15px;width:5px;height:9px;border:solid var(--or);border-width:0 2.5px 2.5px 0;transform:rotate(42deg)}
+.note{font-size:14px;color:var(--mute);margin-top:12px}
+.cost{background:var(--gray)}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 20px}
+.seg button{font:500 16px 'Noto Sans KR','Malgun Gothic',sans-serif;min-height:44px;padding:0 20px;border:1px solid #d1d3d8;border-radius:999px;background:#fff;color:var(--ink);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff;font-weight:700}
+.crs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.crs>div{background:#fff;border-radius:18px;padding:26px 24px}
+.crs h3{font-size:18px;font-weight:700}
+.won{font-size:29px;font-weight:800;color:var(--or2);line-height:1.35;margin-top:8px;font-variant-numeric:tabular-nums}
+.crs small{font-size:14px;color:var(--mute)}.crs p{margin-top:14px}
+.toc{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:1fr 1fr;column-gap:48px}
+.toc li{display:grid;grid-template-columns:1fr auto;gap:2px 16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.toc b{font-size:18px}.toc em{font-style:normal;color:var(--or2);font-weight:700;white-space:nowrap}.toc span{grid-column:1/-1;color:var(--mute)}
+details{border-bottom:1px solid var(--line)}details:first-of-type{margin-top:22px}
+summary{cursor:pointer;font-weight:700;font-size:18px;padding:20px 36px 20px 0;list-style:none;position:relative}
 summary::-webkit-details-marker{display:none}
-summary::after{content:"";position:absolute;right:6px;top:27px;width:9px;height:9px;border:solid var(--sea);border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
+summary::after{content:"";position:absolute;right:6px;top:27px;width:9px;height:9px;border:solid #868b94;border-width:0 2.5px 2.5px 0;transform:rotate(45deg)}
 details[open] summary::after{transform:translateY(5px) rotate(225deg)}
-details p{padding:0 34px 22px 0;color:var(--mute);max-width:44em}
-.end{background:var(--sand);text-align:center}.end .act{justify-content:center;margin-top:28px}
-footer{padding:30px 0 44px;font-size:14px;color:var(--mute)}
-#done{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:15px 22px;border-radius:12px;font-size:16px;width:max-content;max-width:calc(100vw - 32px);z-index:9}
+details p{padding:0 36px 22px 0;color:var(--mute);max-width:46em}
+#know{border-top:1px solid var(--line)}
+.end{background:var(--peach)}
+.end .wrap{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.end .act{display:flex;align-items:center;gap:22px}
+footer{padding:30px 0 40px;font-size:14px;color:var(--mute)}
+.bar{display:none}
+#done{position:fixed;left:50%;bottom:28px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:14px 20px;border-radius:10px;width:max-content;max-width:calc(100vw - 32px);z-index:9}
 [hidden]{display:none!important}
-@media(max-width:900px){.pages{grid-template-columns:1fr 1fr}.crs{grid-template-columns:1fr;gap:28px}.toc{grid-template-columns:1fr}.nav a:not(.buy){display:none}}
-@media(max-width:700px){.hero .wrap{grid-template-columns:1fr}.hero .t{padding-bottom:0}.book{justify-self:center;width:min(74%,300px)}.hero svg.sc{height:34%}.toc li{grid-template-columns:1fr auto}.toc li span{grid-column:1/-1;grid-row:2;margin-top:-12px}.pages{gap:20px 14px}figcaption{font-size:15px}figcaption b{font-size:16px}.seg{display:flex}.seg button{flex:1;padding:0}}
+@media(max-width:820px){
+.nav a{display:none!important}.nav .wrap{height:56px}
+.item{grid-template-columns:1fr;padding-top:0;gap:24px}
+.big{margin-inline:-20px;border-radius:0;padding:24px}.big img{height:auto;width:min(72vw,360px)}
+.crs,.toc{grid-template-columns:1fr}.crs{gap:12px}
+.seg button{flex:1;padding:0}
+.info>.buy,.end .buy{display:none}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;align-items:center;justify-content:space-between;gap:16px;background:#fff;border-top:1px solid var(--line);padding:10px 20px calc(10px + env(safe-area-inset-bottom,0px))}
+.bar .price{font-size:21px}.bar small{display:block;font-size:13px;color:var(--mute);line-height:1.3}.bar .buy{min-height:48px;padding:0 30px;border-radius:8px}
+footer{padding-bottom:110px}#done{bottom:96px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="nav"><div class="wrap"><b>강릉 1박 2일 가이드북</b><a href="#pages">미리보기</a><a href="#course">코스와 예산</a><a href="#toc">차례</a><a href="#know">사기 전에</a><a class="buy" href="#know">구매하기</a></div></header>
+<header class="nav"><div class="wrap"><b>강릉 1박 2일 가이드북</b><a href="#cost">코스와 예산</a><a href="#toc">차례</a><a href="#know">자주 묻는 질문</a><a class="buy" href="#know">구매하기</a></div></header>
 
 <main>
-<section class="hero">
-<svg class="sc" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
-<defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#62b6d9"/><stop offset="1" stop-color="#0b5d8c"/></linearGradient></defs>
-<circle cx="560" cy="92" r="70" fill="#3d8bf2"/><path d="M0 60Q170 20 340 62T700 94H0Z" fill="#8fb0d2" opacity=".6"/>
-<path d="M0 92H1440V360H0Z" fill="url(#g)"/>
-<path d="M480 118h170M505 138h120M530 158h70" stroke="#3d8bf2" stroke-width="6" stroke-linecap="round"/>
-<path d="M0 190q40-9 80 0t80 0 80 0 80 0 80 0 80 0M620 226q40-9 80 0t80 0 80 0 80 0 80 0" stroke="#fff" stroke-width="3" fill="none" opacity=".4"/>
-<path d="M940 360Q980 170 1180 120Q1330 84 1440 110V360Z" fill="#2c5a3c"/>
-<path d="M0 300Q300 246 700 290T1440 280V360H0Z" fill="#dceafa"/>
-<g transform="translate(250 112)"><path d="M-22 172L-14 34H14L22 172Z" fill="#fff"/><path d="M-20 136L-18 104H18L20 136ZM-16 74L-14.500 46H14.500L16 74Z" fill="#1769e0"/><rect x="-17" y="10" width="34" height="24" rx="4" fill="#1769e0"/><path d="M-22 10Q0-14 22 10Z" fill="#11202b"/></g>
-</svg>
-<div class="wrap"><div class="t"><h1>강릉 1박 2일,<br>시간표대로<br>따라가세요</h1>
-<p>자동차 여행 코스 세 가지와 인원별 예산, 숙소 요금 비교를 A4 30쪽에 담은 PDF 가이드북이에요.</p>
-<div class="act"><span class="price" hidden></span><a class="buy" href="#know">구매하기</a><small>PDF 파일, 2026년 12월 조사판</small></div></div>
-<img class="book" src="images/page-1.jpg" width="794" height="1123" alt="강릉 1박 2일 가이드북 표지. 해 뜨는 바다와 등대 그림"></div>
+<section class="wrap item">
+<div>
+<div class="big"><img id="main" src="images/page-1.jpg" width="794" height="1123" alt="강릉 1박 2일 가이드북 표지"></div>
+<div class="thumbs" role="group" aria-label="책 미리보기">
+<button type="button" aria-pressed="true" data-t="표지예요. 그림을 눌러 책 속을 넘겨 보세요."><img src="images/page-1.jpg" alt="표지"></button>
+<button type="button" aria-pressed="false" data-t="시각, 주소, 요금과 이동 순서를 한 쪽에 모은 시간표예요."><img src="images/page-9.jpg" alt="시간표 코스"></button>
+<button type="button" aria-pressed="false" data-t="어느 요일에 출발해야 식당 휴무를 피하는지 알려줘요."><img src="images/page-8.jpg" alt="요일별 휴무"></button>
+<button type="button" aria-pressed="false" data-t="평일, 토요일, 12월 31일의 숙소 요금을 비교해요."><img src="images/page-19.jpg" alt="날짜별 숙소 요금"></button>
+<button type="button" aria-pressed="false" data-t="혼자부터 네 명까지 1인 경비를 계산해 두었어요."><img src="images/page-25.jpg" alt="인원별 예산"></button>
+</div>
+<p id="cap" aria-live="polite">표지예요. 그림을 눌러 책 속을 넘겨 보세요.</p>
+</div>
+
+<div class="info">
+<div class="who"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="24" fill="#ffe0c7"/><path d="M24 10c-6 0-10 4.500-10 10 0 7 10 18 10 18s10-11 10-18c0-5.500-4-10-10-10Z" fill="#f26000"/><circle cx="24" cy="20" r="4" fill="#fff"/></svg><div><b>강원특별자치도 강릉시</b><span>2026년 12월 조사판</span></div></div>
+<h1>강릉 1박 2일 가이드북, 시간표대로 따라가세요</h1>
+<p class="cat">여행, PDF 파일</p>
+<span class="price" hidden></span>
+<p class="d">자동차로 강릉에 가는 분을 위한 책이에요. 몇 시에 어디로 가고 얼마를 쓰는지 A4 30쪽에 정리했어요.</p>
+<ul><li>이틀 시간표가 있는 코스 세 가지</li><li>1명부터 4명까지 인원별 예산</li><li>평일, 토요일, 연말 숙소 요금 비교</li><li>휴무를 피하는 출발 요일 표</li><li>출발 전 점검표와 경비 기록표</li></ul>
+<a class="buy" href="#know">구매하기</a>
+<p class="note">웹 자료를 조사해 만든 책이고, 직접 다녀온 후기는 아니에요.</p>
+</div>
 </section>
 
-<section class="sec" id="pages"><div class="wrap">
-<h2>책 속을 미리 보세요</h2><p class="sub">인쇄해서 들고 다녀도 되고, 휴대폰에 담아 가도 돼요.</p>
-<div class="pages">
-<figure><img loading="lazy" src="images/page-9.jpg" width="794" height="1123" alt="코스 1의 1일차 시간표가 있는 쪽"><figcaption><b>시간표 코스</b>시각, 주소, 요금과 이동 순서를 한 쪽에 모았어요.</figcaption></figure>
-<figure><img loading="lazy" src="images/page-8.jpg" width="794" height="1123" alt="출발 요일별 추천 표가 있는 쪽"><figcaption><b>요일별 휴무</b>어느 요일에 출발해야 식당 휴무를 피하는지 알려줘요.</figcaption></figure>
-<figure><img loading="lazy" src="images/page-19.jpg" width="794" height="1123" alt="숙소 요금을 막대로 비교한 쪽"><figcaption><b>날짜별 숙소 요금</b>평일, 토요일, 12월 31일 요금을 나란히 비교해요.</figcaption></figure>
-<figure><img loading="lazy" src="images/page-25.jpg" width="794" height="1123" alt="인원별 1인 경비 표가 있는 쪽"><figcaption><b>인원별 예산</b>혼자부터 네 명까지 1인 경비를 계산해 두었어요.</figcaption></figure>
-</div></div></section>
-
-<section class="sec sea" id="course"><div class="wrap">
-<h2>코스 세 가지, 1인 경비까지 계산했어요</h2><p class="sub">함께 가는 인원을 눌러 보세요.</p>
+<section class="sec cost" id="cost"><div class="wrap">
+<h2>몇 명이 함께 가세요?</h2><p class="sub">인원을 누르면 코스별 1인 경비가 바뀌어요.</p>
 <div class="seg" role="group" aria-label="인원"><button type="button" aria-pressed="false">1명</button><button type="button" aria-pressed="true">2명</button><button type="button" aria-pressed="false">3명</button><button type="button" aria-pressed="false">4명</button></div>
 <div class="crs" aria-live="polite">
 <div><h3>균형형</h3><div class="won">154,400원</div><small>1인, 평일 1박</small><p>수목원 숲길, 중앙시장, 경포호, 안목 커피거리를 고르게 돌아요. 처음 가는 분께 맞아요.</p></div>
 <div><h3>알뜰 걷기형</h3><div class="won">135,400원</div><small>1인, 평일 1박</small><p>경포호를 한 바퀴 돌고 송정 솔숲을 걸어요. 입장료가 없고 경비가 가장 적어요.</p></div>
 <div><h3>고즈넉 한옥형</h3><div class="won">154,400원</div><small>1인, 평일 1박</small><p>오죽헌과 선교장을 보고 한적한 순긋해변과 사천진해변에서 쉬어요.</p></div>
 </div>
-<p class="fine">숙소, 네 끼, 커피, 입장료, 서울에서 오가는 기름값과 통행료를 더한 예상 금액이에요. 2026년 12월에 조회한 요금과 일부 추정값으로 계산했고, 실제 비용은 달라질 수 있어요.</p>
+<p class="note">숙소, 네 끼, 커피, 입장료, 서울에서 오가는 기름값과 통행료를 더한 예상 금액이에요. 책값은 들어 있지 않아요. 2026년 12월에 조회한 요금과 일부 추정값으로 계산했고, 실제 비용은 달라질 수 있어요.</p>
 </div></section>
 
-<section class="sec" id="toc"><div class="wrap toc">
-<div><h2>30쪽에 담은 것</h2><p class="sub">읽을거리보다 여행 중에 바로 쓰는 표와 점검표를 많이 넣었어요.</p></div>
-<ol>
-<li><b>왜 강릉인가</b><span>권역 지도, 취향별 코스 고르기, 비와 바람 대비</span><em>2~6쪽</em></li>
-<li><b>코스별 일정</b><span>코스 세 가지의 이틀 시간표, 식당, 카페, 기념품, 정동진 일출</span><em>7~18쪽</em></li>
-<li><b>숙소</b><span>인원에 맞는 방, 날짜별 요금, 주요 장소까지의 거리</span><em>19~22쪽</em></li>
-<li><b>축제</b><span>한 해 축제와 새해 해맞이</span><em>23~24쪽</em></li>
-<li><b>예산</b><span>인원별 경비, 교통비 계산, 준비 점검표, 경비 기록표</span><em>25~27쪽</em></li>
-<li><b>출처</b><span>책에 쓴 자료 108개의 목록</span><em>28~30쪽</em></li>
+<section class="sec" id="toc"><div class="wrap">
+<h2>30쪽에 이런 내용이 있어요</h2>
+<ol class="toc">
+<li><b>왜 강릉인가</b><em>2~6쪽</em><span>권역 지도, 취향별 코스 고르기, 비와 바람 대비</span></li>
+<li><b>코스별 일정</b><em>7~18쪽</em><span>이틀 시간표, 식당, 카페, 기념품, 정동진 일출</span></li>
+<li><b>숙소</b><em>19~22쪽</em><span>인원에 맞는 방, 날짜별 요금, 주요 장소까지의 거리</span></li>
+<li><b>축제</b><em>23~24쪽</em><span>한 해 축제와 새해 해맞이</span></li>
+<li><b>예산</b><em>25~27쪽</em><span>인원별 경비, 교통비 계산, 점검표와 기록표</span></li>
+<li><b>출처</b><em>28~30쪽</em><span>책에 쓴 자료 108개의 목록</span></li>
 </ol></div></section>
 
-<section class="sec know" id="know"><div class="wrap">
-<h2>사기 전에 확인하세요</h2>
+<section class="sec" id="know"><div class="wrap">
+<h2>자주 묻는 질문</h2>
 <details open><summary>차 없이 가도 쓸 수 있나요?</summary><p>자동차 여행에 맞춘 책이에요. 코스의 이동 순서와 교통비가 모두 차를 기준으로 되어 있어서, 기차나 버스 여행에는 맞지 않아요.</p></details>
 <details><summary>서울이 아닌 곳에서 출발해도 되나요?</summary><p>오전 10시쯤 강릉에 도착하면 같은 시간표를 쓸 수 있어요. 교통비는 서울 출발로 계산했으니 책에 있는 계산법으로 다시 구하세요.</p></details>
 <details><summary>정보는 어떻게 모았나요?</summary><p>2026년 12월 15일부터 24일까지 웹 자료와 숙소 예약 사이트를 조사해 정리했어요. 직접 다녀와서 쓴 후기가 아니고, 가게에 전화로 확인하지도 않았어요. 다시 확인할 정보에는 책 안에 표시를 붙였어요.</p></details>
@@ -133,11 +150,12 @@ footer{padding:30px 0 44px;font-size:14px;color:var(--mute)}
 <details><summary>어떤 파일을 받나요?</summary><p>A4 크기 30쪽 PDF 파일 한 개예요. 휴대폰과 컴퓨터에서 볼 수 있고, 인쇄할 때는 용지를 A4로 고르세요.</p></details>
 </div></section>
 
-<section class="sec end"><div class="wrap"><h2>이번 강릉은 계획부터 가볍게</h2>
+<section class="sec end"><div class="wrap"><h2>이번 강릉은<br>계획부터 가볍게</h2>
 <div class="act"><span class="price" hidden></span><a class="buy" href="#know">구매하기</a></div></div></section>
 </main>
 
 <footer><div class="wrap"><p id="seller" hidden></p><p>강릉 1박 2일 가이드북, 2026년 12월 조사판. 허락 없이 복제하거나 다시 배포할 수 없어요.</p></div></footer>
+<div class="bar"><div><span class="price" hidden></span><small>PDF, A4 30쪽</small></div><a class="buy" href="#know">구매하기</a></div>
 <div id="done" role="status" hidden>판매를 준비하고 있어요. 조금만 기다려 주세요.</div>
 
 <script>
@@ -156,11 +174,16 @@ const SHOP = { price: '9,900원', checkout: '', seller: '' };
     if (SHOP.checkout) { a.href = SHOP.checkout; a.removeAttribute('download'); return; }
     a.addEventListener('click', (e) => { e.preventDefault(); done.hidden = false; clearTimeout(timer); timer = setTimeout(() => { done.hidden = true; }, 5000); });
   });
+  const pick = (list, i) => list.forEach((x, j) => x.setAttribute('aria-pressed', i === j));
+  const main = document.getElementById('main'), cap = document.getElementById('cap'), th = all('.thumbs button');
+  th.forEach((b, i) => b.addEventListener('click', () => {
+    const im = b.querySelector('img'); pick(th, i);
+    main.src = im.getAttribute('src'); main.alt = '강릉 1박 2일 가이드북 ' + im.alt; cap.textContent = b.dataset.t;
+  }));
   const cost = [[234700, 215700, 234700], [154400, 135400, 154400], [132000, 113000, 132000], [120500, 101500, 120500]];
   const seg = all('.seg button'), won = all('.won');
   seg.forEach((b, i) => b.addEventListener('click', () => {
-    seg.forEach((x, j) => x.setAttribute('aria-pressed', i === j));
-    won.forEach((w, j) => { w.textContent = cost[i][j].toLocaleString('ko-KR') + '원'; });
+    pick(seg, i); won.forEach((w, j) => { w.textContent = cost[i][j].toLocaleString('ko-KR') + '원'; });
   }));
 }
 </script>
