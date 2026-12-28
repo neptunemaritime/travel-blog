@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>여행 노트</title>
+<meta name="claude:search" content="국내 여행지를 조사해 정리하는 개인 여행 블로그의 첫 화면이에요. 해 뜨는 바다와 소나무 언덕 그림 아래에 첫 글, 준비 중인 글 목록, 국내·국외 지역 분류가 있어요. 정적 HTML로 만든 블로그 홈, 여행 블로그 템플릿이라고도 할 수 있어요.">
+<meta name="description" content="국내 여행지를 직접 조사하고 확인한 정보만 정리하는 여행 블로그">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home" data-base="">
+<header class="top" id="top"><div class="wrap"><a class="brand" href="index.html" data-site-name>여행 노트</a></div></header>
+
+<section class="hero">
+  <svg class="scene" viewBox="0 0 1200 520" preserveAspectRatio="xMidYMax slice" aria-label="해 뜨는 동해 바다와 소나무 언덕, 빨간 등대">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky2)"/><stop offset="1" stop-color="var(--sky1)"/></linearGradient>
+      <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sea3)"/><stop offset="1" stop-color="var(--sea)"/></linearGradient>
+    </defs>
+    <rect width="1200" height="520" fill="url(#sky)"/>
+    <circle cx="900" cy="300" r="70" fill="var(--sun)"/>
+    <path d="M0 300 Q160 250 330 285 T640 270 L640 310 L0 310Z" fill="var(--hill)" opacity=".55"/>
+    <rect y="300" width="1200" height="220" fill="url(#sea)"/>
+    <path d="M820 318h160M845 334h110M870 350h60" stroke="var(--sun)" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+    <path d="M0 360q40-8 80 0t80 0 80 0 80 0 80 0 80 0 80 0" stroke="#fff" stroke-width="3" fill="none" opacity=".35"/>
+    <path d="M200 410q40-8 80 0t80 0 80 0 80 0 80 0" stroke="#fff" stroke-width="3" fill="none" opacity=".3"/>
+    <!-- 모래사장 -->
+    <path d="M0 470 Q300 430 620 455 T1200 440 V520 H0Z" fill="var(--sand)"/>
+    <path d="M0 492 Q320 470 640 485 T1200 478 V520 H0Z" fill="var(--sand2)"/>
+    <path d="M0 470 Q300 430 620 455 T1200 440" stroke="#fff" stroke-width="5" fill="none" opacity=".7"/>
+    <!-- 등대 -->
+    <g transform="translate(560 330)">
+      <path d="M-40 130 Q0 110 40 130Z" fill="var(--sand2)"/>
+      <path d="M-14 120 L-10 20 H10 L14 120Z" fill="#fff"/>
+      <path d="M-13 95 L-12 70 H12 L13 95Z M-11 48 L-10 30 H10 L11 48Z" fill="var(--accent)"/>
+      <path d="M0 20 L14 120 H4 L3 20Z" fill="#000" opacity=".12"/>
+      <rect x="-12" y="6" width="24" height="16" rx="3" fill="var(--accent)"/>
+      <path d="M-15 6 Q0 -10 15 6Z" fill="var(--ink)"/>
+    </g>
+    <!-- 소나무 언덕 -->
+    <path d="M0 520 V330 Q120 300 230 350 Q300 390 330 520Z" fill="var(--pine)"/>
+    <g fill="none" stroke="var(--pine)" stroke-width="9" stroke-linecap="round"><path d="M80 330 Q70 250 110 170"/><path d="M190 350 Q210 280 180 210"/></g>
+    <g fill="var(--pine2)">
+      <ellipse cx="110" cy="170" rx="70" ry="22"/><ellipse cx="70" cy="215" rx="55" ry="18"/><ellipse cx="135" cy="245" rx="50" ry="16"/>
+      <ellipse cx="180" cy="210" rx="58" ry="18"/><ellipse cx="220" cy="262" rx="45" ry="15"/>
+    </g>
+    <g fill="var(--pine)"><ellipse cx="118" cy="178" rx="60" ry="12"/><ellipse cx="188" cy="217" rx="48" ry="10"/><ellipse cx="78" cy="221" rx="44" ry="9"/></g>
+  </svg>
+  <div class="copy">
+    <h1 data-site-name>여행 노트</h1>
+    <p>국내 여행지를 직접 조사해서 정리해요. 확인한 정보와 확인하지 못한 정보를 나눠 적어요. 첫 여행지는 강릉이에요.</p>
+  </div>
+</section>
+
+<section class="band"><div class="wrap">
+  <div class="head"><h2>첫 글</h2><p>강릉 · 기념품</p></div>
+  <article class="feature" id="feature">
+    <div class="art">
+      <svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-label="접시에 담긴 한과와 떡">
+        <rect width="400" height="260" fill="var(--sand)"/>
+        <ellipse cx="200" cy="190" rx="170" ry="40" fill="#000" opacity=".1"/>
+        <ellipse cx="200" cy="175" rx="165" ry="45" fill="#fff"/>
+        <ellipse cx="200" cy="170" rx="140" ry="34" fill="var(--soft)"/>
+        <!-- 유과 -->
+        <g><rect x="90" y="120" width="70" height="38" rx="18" fill="#fbf6ec"/><rect x="90" y="120" width="70" height="14" rx="7" fill="#fff"/><g fill="#e9d9b5"><circle cx="105" cy="145" r="2"/><circle cx="125" cy="150" r="2"/><circle cx="145" cy="142" r="2"/></g></g>
+        <g><rect x="120" y="100" width="66" height="36" rx="17" fill="#f6c7c0"/><rect x="120" y="100" width="66" height="12" rx="6" fill="#fadad5"/></g>
+        <!-- 기정떡 -->
+        <g><rect x="205" y="125" width="58" height="34" rx="6" fill="#fffaf0"/><rect x="205" y="125" width="58" height="8" rx="4" fill="#fff"/><circle cx="234" cy="140" r="5" fill="var(--accent)"/></g>
+        <!-- 감자떡 -->
+        <g fill="#efe9df"><ellipse cx="290" cy="150" rx="24" ry="14"/><ellipse cx="300" cy="128" rx="22" ry="13"/></g>
+        <g fill="#fff" opacity=".7"><ellipse cx="284" cy="145" rx="10" ry="4"/><ellipse cx="295" cy="123" rx="9" ry="4"/></g>
+        <!-- 찰떡 -->
+        <g><rect x="225" y="160" width="60" height="20" rx="8" fill="#e8e2d6"/><rect x="225" y="160" width="60" height="7" rx="4" fill="#fff"/></g>
+        <g font-family="Noto Sans KR,sans-serif" font-size="13" fill="var(--ink)">
+          <text x="94" y="94">유과</text><text x="210" y="116">기정떡</text><text x="310" y="104">감자떡</text><text x="290" y="196">찰떡</text>
+        </g>
+      </svg>
+    </div>
+    <div class="body"></div>
+  </article>
+</div></section>
+
+<section class="band" style="background:var(--soft)"><div class="wrap">
+  <div class="head"><h2>다음에 올라올 글</h2><p>조사를 마친 순서대로 올려요</p></div>
+  <div id="plan"></div>
+</div></section>
+
+<section class="band"><div class="wrap">
+  <div class="head"><h2>지역별로 보기</h2><p>국내부터 채우고, 국외는 나중에 열어요</p></div>
+  <div class="regions" id="regions"></div>
+</div></section>
+
+<section class="band" id="about" style="background:var(--sand)"><div class="wrap" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px">
+  <div><h2>이 블로그는</h2></div>
+  <div style="display:flex;flex-direction:column;gap:12px">
+    <p>여행 전에 웹 검색으로 장소를 조사하고, 정보마다 얼마나 확실한지 표시해서 올려요.</p>
+    <p>✅ 확인: 출처 두 곳 이상이 같거나 공식 자료로 확인됨<br>⚠️ 불확실: 출처끼리 다르거나 출처가 하나뿐<br>❓ 확인 안 됨: 검색으로 찾지 못함</p>
+    <p>가격과 영업시간은 바뀔 수 있으니, 가기 전에 한 번 더 확인해 주세요.</p>
+  </div>
+</div></section>
+
+<footer class="foot band" id="foot"></footer>
+<script src="site.js"></script>
+</body>
+</html>
