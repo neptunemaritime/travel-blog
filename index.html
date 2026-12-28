@@ -18,10 +18,10 @@
       <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sea3)"/><stop offset="1" stop-color="var(--sea)"/></linearGradient>
     </defs>
     <rect width="1200" height="520" fill="url(#sky)"/>
-    <circle cx="900" cy="300" r="70" fill="var(--sun)"/>
+    <circle cx="760" cy="300" r="70" fill="var(--sun)"/>
     <path d="M0 300 Q160 250 330 285 T640 270 L640 310 L0 310Z" fill="var(--hill)" opacity=".55"/>
     <rect y="300" width="1200" height="220" fill="url(#sea)"/>
-    <path d="M820 318h160M845 334h110M870 350h60" stroke="var(--sun)" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+    <path d="M680 318h160M705 334h110M730 350h60" stroke="var(--sun)" stroke-width="4" stroke-linecap="round" opacity=".7"/>
     <path d="M0 360q40-8 80 0t80 0 80 0 80 0 80 0 80 0 80 0" stroke="#fff" stroke-width="3" fill="none" opacity=".35"/>
     <path d="M200 410q40-8 80 0t80 0 80 0 80 0 80 0" stroke="#fff" stroke-width="3" fill="none" opacity=".3"/>
     <!-- 모래사장 -->
@@ -38,13 +38,13 @@
       <path d="M-15 6 Q0 -10 15 6Z" fill="var(--ink)"/>
     </g>
     <!-- 소나무 언덕 -->
-    <path d="M0 520 V330 Q120 300 230 350 Q300 390 330 520Z" fill="var(--pine)"/>
+    <g transform="translate(1200 0) scale(-1 1)"><path d="M0 520 V330 Q120 300 230 350 Q300 390 330 520Z" fill="var(--pine)"/>
     <g fill="none" stroke="var(--pine)" stroke-width="9" stroke-linecap="round"><path d="M80 330 Q70 250 110 170"/><path d="M190 350 Q210 280 180 210"/></g>
     <g fill="var(--pine2)">
       <ellipse cx="110" cy="170" rx="70" ry="22"/><ellipse cx="70" cy="215" rx="55" ry="18"/><ellipse cx="135" cy="245" rx="50" ry="16"/>
       <ellipse cx="180" cy="210" rx="58" ry="18"/><ellipse cx="220" cy="262" rx="45" ry="15"/>
     </g>
-    <g fill="var(--pine)"><ellipse cx="118" cy="178" rx="60" ry="12"/><ellipse cx="188" cy="217" rx="48" ry="10"/><ellipse cx="78" cy="221" rx="44" ry="9"/></g>
+    <g fill="var(--pine)"><ellipse cx="118" cy="178" rx="60" ry="12"/><ellipse cx="188" cy="217" rx="48" ry="10"/><ellipse cx="78" cy="221" rx="44" ry="9"/></g></g>
   </svg>
   <div class="copy">
     <h1 data-site-name>여행 노트</h1>
@@ -60,7 +60,7 @@
         <rect width="400" height="260" fill="var(--sand)"/>
         <ellipse cx="200" cy="190" rx="170" ry="40" fill="#000" opacity=".1"/>
         <ellipse cx="200" cy="175" rx="165" ry="45" fill="#fff"/>
-        <ellipse cx="200" cy="170" rx="140" ry="34" fill="var(--soft)"/>
+        <ellipse cx="200" cy="170" rx="140" ry="34" fill="#f3f7fa"/>
         <!-- 유과 -->
         <g><rect x="90" y="120" width="70" height="38" rx="18" fill="#fbf6ec"/><rect x="90" y="120" width="70" height="14" rx="7" fill="#fff"/><g fill="#e9d9b5"><circle cx="105" cy="145" r="2"/><circle cx="125" cy="150" r="2"/><circle cx="145" cy="142" r="2"/></g></g>
         <g><rect x="120" y="100" width="66" height="36" rx="17" fill="#f6c7c0"/><rect x="120" y="100" width="66" height="12" rx="6" fill="#fadad5"/></g>
@@ -72,7 +72,7 @@
         <!-- 찰떡 -->
         <g><rect x="225" y="160" width="60" height="20" rx="8" fill="#e8e2d6"/><rect x="225" y="160" width="60" height="7" rx="4" fill="#fff"/></g>
         <g font-family="Noto Sans KR,sans-serif" font-size="13" fill="var(--ink)">
-          <text x="94" y="94">유과</text><text x="210" y="116">기정떡</text><text x="310" y="104">감자떡</text><text x="290" y="196">찰떡</text>
+          <text x="94" y="94">유과</text><text x="210" y="116">기정떡</text><text x="310" y="104">감자떡</text><text x="290" y="196" fill="#11202b">찰떡</text>
         </g>
       </svg>
     </div>
