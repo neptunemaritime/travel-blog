@@ -12,6 +12,7 @@
   2. 〔대괄호〕 부분을 모두 바꾸고, 안 쓰는 블록은 지우기
   3. site.js 의 POSTS 맨 위에 글 정보 추가 (slug = 파일 이름에서 .html 뺀 것)
   4. PLANNED 에 있던 주제면 거기서 지우기
+  5. sitemap.xml 에 새 글 주소 추가
 
   사실 정보 규칙
   - 주소·가격·운영시간·전화번호·휴무는 조사결과/ 폴더에 있는 내용만 쓴다.
@@ -24,6 +25,21 @@
 -->
 <title>〔짧은 글 제목〕 | 여행 노트</title>
 <meta name="description" content="〔검색 결과에 보일 한두 문장: 무엇을, 몇 곳, 어떤 정보를 정리했는지〕">
+<!-- 검색·공유용 정보: 〔 〕를 모두 바꾸기. 전용 그림이 없으면 og-home.png 를 그대로 쓰기 -->
+<link rel="canonical" href="https://neptunemaritime.github.io/travel-blog/posts/〔파일 이름〕.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="여행 노트">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="〔글 제목〕">
+<meta property="og:description" content="〔공유할 때 보일 한 문장〕">
+<meta property="og:url" content="https://neptunemaritime.github.io/travel-blog/posts/〔파일 이름〕.html">
+<meta property="og:image" content="https://neptunemaritime.github.io/travel-blog/images/og-home.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="〔그림 설명〕">
+<meta property="article:published_time" content="〔발행일. 예: 2026-12-15〕">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../style.css">
 </head>
 <body data-page="post" data-base="../">

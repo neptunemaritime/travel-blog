@@ -3,6 +3,7 @@
    ========================================================= */
 const SITE = {
   name: '여행 노트',
+  tagline: '강릉 여행 정보 블로그', // 첫 화면의 브라우저 탭·검색 제목에 이름과 함께 보여요
   about: '국내 여행지를 직접 조사하고, 확인한 정보와 확인하지 못한 정보를 나눠 적는 블로그예요.',
   year: 2026
 };
@@ -73,7 +74,7 @@ const PLANNED_COUNT = PLANNED.reduce((n, g) => n + g.items.length, 0);
     $('foot').innerHTML = `<div class="wrap"><div><b>${esc(SITE.name)}</b><p>${esc(SITE.about)}</p></div><p>© ${SITE.year} ${esc(SITE.name)}</p></div>`;
   }
   document.querySelectorAll('[data-site-name]').forEach(el => el.textContent = SITE.name);
-  if (page === 'home') document.title = SITE.name;
+  if (page === 'home') document.title = `${SITE.name} | ${SITE.tagline}`;
 
   const postLink = p => `${base}posts/${p.slug}.html`;
 
