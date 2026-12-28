@@ -9,15 +9,15 @@
   --sea:light-dark(#0b5d8c,#0e4566);
   --sea2:light-dark(#1c7fb0,#155c85);
   --sea3:light-dark(#62b6d9,#2a7aa3);
-  --sky1:light-dark(#ffd4b0,#0b1d30);
-  --sky2:light-dark(#fff4e8,#1b3654);
-  --sun:light-dark(#ff6a3d,#f3e6c4);
-  --sand:light-dark(#ecdcbd,#3b3427);
-  --sand2:light-dark(#d9c49c,#2c271d);
+  --sky1:light-dark(#b5d8fa,#0b1d30);
+  --sky2:light-dark(#edf6ff,#1b3654);
+  --sun:light-dark(#3d8bf2,#b9dbff);
+  --sand:light-dark(#dceafa,#1b3145);
+  --sand2:light-dark(#bcd5ee,#142637);
   --pine:light-dark(#2c5a3c,#21402c);
   --pine2:light-dark(#3f7a52,#2c5639);
-  --hill:light-dark(#c9a99a,#22344a);
-  --accent:light-dark(#e8492a,#ff7a5c);
+  --hill:light-dark(#8fb0d2,#22344a);
+  --accent:light-dark(#1769e0,#2b74e0);
   --soft:light-dark(#f3f7fa,#11232f);
 }
 :root[data-theme=light]{color-scheme:light}
